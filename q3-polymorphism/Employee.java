@@ -7,5 +7,5 @@ public class Employee {
     public String getId() { return id; }
     public String getRole() { return "Salaried"; }
     public double calculatePay() { return monthlySalary; }
-    @Override public String toString() { return String.format("[%s] %s ^(%s^) - Pay: GHS %%.2f", id, name, getRole(), calculatePay()); }
+    @Override public String toString() { return String.format("[%s] %s (%s) - Pay: GHS %.2f", id, name, getRole(), calculatePay()); }
 }
